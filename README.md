@@ -27,3 +27,20 @@ I highly recommend beginners and advanced neovim users read [LazyVim for Ambitio
 - [Chapter 16: AI](https://lazyvim-ambitious-devs.phillips.codes/course/chapter-16/)
 - [Chapter 17: Debugging](https://lazyvim-ambitious-devs.phillips.codes/course/chapter-17/)
 - [Chapter 18: Testing](https://lazyvim-ambitious-devs.phillips.codes/course/chapter-18/)
+
+# Helpful Hints
+
+The following are helpful hints or keymappings that I always forget about.
+
+## If an error pops up but disappears quickly you can use the noice commands to review the errors.
+
+
+| What | Keymap | Command |
+|---|---|---|
+| Last message (best for one recent error) | `<leader>snl` | `:Noice last` |
+| Full message history | `<leader>snh` | `:Noice history` |
+| Only errors | `<leader>sne` | `:Noice errors` |
+| Notification history (Snacks) | `<leader>n` | `:lua Snacks.notifier.show_history()` |
+| Built-in Neovim fallback | — | `:messages` |
+
+For an error that already disappeared, `<leader>snl` is quick option. The history windows are normal buffers, so you can copy the full error text out of them.
